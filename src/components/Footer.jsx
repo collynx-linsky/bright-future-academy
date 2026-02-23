@@ -21,6 +21,9 @@ export default function Footer() {
             <Link to="/admissions">Admissions</Link>
             <Link to="/gallery">Gallery</Link>
             <Link to="/contact">Contact</Link>
+            <a className="link" href="https://YOUR-LIVE-LINK.vercel.app" target="_blank" rel="noreferrer">
+              Live Demo ↗
+            </a>
           </div>
         </div>
 
@@ -36,6 +39,9 @@ export default function Footer() {
 
       <div className="container footer-bottom">
         <span className="muted">© {year} Bright Future Academy.</span>
+        <span className="muted">
+          Built by COLLYNX LINSKY • React + Vite
+        </span>
       </div>
     </footer>
   );

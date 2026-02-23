@@ -1,0 +1,15 @@
+
+---
+
+## 2) Add “Built by COLLYNX LINSKY” to Footer (portfolio branding)
+
+Open: **`src/components/Footer.jsx`**  
+Find the bottom area (usually copyright) and add this line:
+
+```jsx
+<p className="muted small" style={{ marginTop: 10 }}>
+  Built by <b>COLLYNX LINSKY</b> • React + Vite • Live Demo:{" "}
+  <a className="link" href="https://bright-future-academy-amber.vercel.app/" target="_blank" rel="noreferrer">
+    bright-future-academy-amber.vercel.app
+  </a>
+</p>

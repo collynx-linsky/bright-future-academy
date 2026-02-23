@@ -1,5 +1,7 @@
 # Bright Future Academy — Demo School Website (React + Vite)
 
+Live Demo: https://bright-future-academy-amber.vercel.app/
+
 A clean, responsive school website demo built with **React 19** and **Vite** for portfolio showcasing.
 
 ## ✨ Features
@@ -21,8 +23,8 @@ A clean, responsive school website demo built with **React 19** and **Vite** for
 - Framer Motion
 - Vanilla CSS (custom design system)
 
-## 🚀 Getting Started
+## 🚀 Run Locally
 
-### 1) Install dependencies
+### Install
 ```bash
 npm install
